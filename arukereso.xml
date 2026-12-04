@@ -92,97 +92,6 @@ A tágas, 120 × 46 cm-es futófelület minden futó számára megfelelő helyet
 		</Attributes>
 	</Product>
 	<Product>
-		<Identifier><![CDATA[OSC4]]></Identifier>
-		<Manufacturer><![CDATA[Orion]]></Manufacturer>
-		<Name><![CDATA[Orion Sprint C4 futópad]]></Name>
-		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
-		<ProductUrl><![CDATA[https://futopadoutlet.hu/Orion-Sprint-C4-futopad]]></ProductUrl>
-		<Price>149900</Price>
-		<NetPrice>118031</NetPrice>
-		<ProductNumber><![CDATA[OSC4]]></ProductNumber>
-		<Description><![CDATA[Orion Sprint C4 elektromos futópad
-Otthoni használatra
-Motor: 3 le
-Sebesség: 0.8-15 km/h
-Automatikus dőlés: 15 szint
-A futófelület mérete: 130*45 cm
-A termék súlya: 84 kg
-A felhasználó maximálisan megengedett tömege: 130 kg
-Kék fénnyel működő LED
-Számítógép funkciók: Idő, Sebesség, Távolság, Kalóriák, Pulzus
-Előprogramozott módok: 12
-Kézi mód: 1
-Termék mérete: 180 x 75 x 140 cm
-Kézi irányítású szívritmus szenzor
-Hengeres összecsukó rendszer
-Automatikus, lassú szétnyitás a henger hidraulikus rendszerének köszönhetően
-Futás közben fellépő sokkhatások csökkentésére szolgáló csillapító rendszer
-Rugalmas csillapító párnák
-Biztonsági kulcs funkció - mágneses kulcs, mely egyensúlyvesztés esetén lehetővé teszi a futópad azonnali leállítását
-Egyszerű és csendes működést biztosító rendszer
-Kerekek az egyszerű mozgathatóság érdekében
-A dobozban 95%-os mértékben összerakva
-Sebesség kiválasztását szolgáló gyorsbillentyűk
-Dőlésszög kiválasztását szolgáló gyorsbillentyűk
-Sebességszabályzó gombok a fogantyún
-A futófelület automatikus kenését biztosító rendszer]]></Description>
-		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/OSC4.jpg]]></ImageUrl>
-		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/OSC4_altpic_1.jpg]]></ImageUrl2>
-		<ImageUrl3><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/OSC4_altpic_2.jpg]]></ImageUrl3>
-		<DeliveryTime>NO</DeliveryTime>
-		<Oversize>0</Oversize>
-		<Weight>84 kg</Weight>
-		<Warranty>12</Warranty>
-		<BasketDisabled>1</BasketDisabled>
-		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
-		<Attributes>
-			<Attribute>
-				<Attribute_name><![CDATA[Hivatalos importőr]]></Attribute_name>
-				<Attribute_value><![CDATA[Hayranfitness Kft.]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Teherbírás]]></Attribute_name>
-				<Attribute_value><![CDATA[110 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Futófelület mérete]]></Attribute_name>
-				<Attribute_value><![CDATA[130 x 45 cm]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Motor teljesítmény]]></Attribute_name>
-				<Attribute_value><![CDATA[3 LE]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Dőlésszög]]></Attribute_name>
-				<Attribute_value><![CDATA[15]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Végsebesség]]></Attribute_name>
-				<Attribute_value><![CDATA[15 km/h]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Programok száma]]></Attribute_name>
-				<Attribute_value><![CDATA[12]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Súly]]></Attribute_name>
-				<Attribute_value><![CDATA[84 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Telefon - táblagéptartó van?]]></Attribute_name>
-				<Attribute_value><![CDATA[Van]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Méret]]></Attribute_name>
-				<Attribute_value><![CDATA[180 x 75 x 140 cm]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
-				<Attribute_value><![CDATA[BIDx15]]></Attribute_value>
-			</Attribute>
-		</Attributes>
-	</Product>
-	<Product>
 		<Identifier><![CDATA[GHN075]]></Identifier>
 		<Manufacturer><![CDATA[Marshal Fitness]]></Manufacturer>
 		<Name><![CDATA[Marshal GHN075 futópad]]></Name>
@@ -14222,6 +14131,139 @@ Teljes körű garancia: 36 hónap / 3 év]]></Description>
 			<Attribute>
 				<Attribute_name><![CDATA[Programok száma]]></Attribute_name>
 				<Attribute_value><![CDATA[24]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
+				<Attribute_value><![CDATA[BIDx15]]></Attribute_value>
+			</Attribute>
+		</Attributes>
+	</Product>
+	<Product>
+		<Identifier><![CDATA[19886-2]]></Identifier>
+		<Manufacturer><![CDATA[inSPORTline]]></Manufacturer>
+		<Name><![CDATA[Fitness kerékpár inSPORTline Alfan fekete]]></Name>
+		<Category><![CDATA[Sport > Fitnesz > Szobakerékpár]]></Category>
+		<ProductUrl><![CDATA[https://futopadoutlet.hu/Fitness-kerekpar-Alfan-fekete-inSPORTline]]></ProductUrl>
+		<Price>97800</Price>
+		<NetPrice>77008</NetPrice>
+		<ProductNumber><![CDATA[19886-2]]></ProductNumber>
+		<EanCode>8596084133403</EanCode>
+		<Description><![CDATA[Megbízható spinning kerékpárt keresel otthoni használatra? Akkor az inSPORTline Alfan fitness kerékpár az egyértelmű választás! Stabil szerkezetet, igény szerint állítható vázat, minden alap edzési funkciót - ugyanakkor manuális vezérlésre támaszkodik, és ennek köszönhetően nem kell külön áramforrásba dugni.
+Az összes edzési adatot könnyen olvasható kijelzőn követheted, míg a markolatok érzékelői lehetővé teszik a pulzusszám nyomon követését. A képernyő alatt van egy tablettartó, amely lehetővé teszi az internet böngészését vagy edzés közben videók megtekintését.
+Az ellenállás beállításához mindössze annyit kell tenned, hogy forgasd el a szabályozó gombot. Ha teljesen le kell állítani a gépet, nyomd le teljesen a gombot. Kifejezetten otthoni használatra alkalmas a bevált klasszikus, modern formatervezésű inSPORTline Alfan fitness kerékpár.
+Főbb jellemzők:
+- stabil otthoni kerékpár
+- ülés és a markolat helyzetét a felhasználó magassága szerint lehet beállítani
+- az ellenállás manuális beállítása
+- vészfék
+- pulzusmérő érzékelők a fogantyúkban
+- könnyen kezelhető kijelző, amely lehetővé teszi az edzési adatok követését
+- tablet tartó
+- kijelzőn megjelenik: az idő, az aktuális és a teljes távolság, a kalória, a pulzusszám
+- kijelző áramforrása: 2x AA elem (mellékelve)
+Technikai adatok - Fitness kerékpár inSPORTline Alfan:
+Műszaki adatok
+Paraméterek
+lendkerék súlya: 6 kg
+terhelésszabályozás: kézi
+terhelésfokozat: folyamatos terhelésszabályozás
+fékrendszer: súrlódó
+meghajtás: szíj
+szabadonfutás: nem
+HRC program: nem
+vízszintesen állítható nyereg: igen
+függőlegesen állítható nyereg: igen
+vízszintesen állítható kormány: nem
+függőlegesen álítható kormány: igen
+vészfék: igen
+lendkerék és szíjburkolat: igen
+kulacstartó: nem
+tablet tartó: igen
+szállítókerekek: igen
+talajkiegyenlítő rendszer: igen
+kijelző: igen
+pulzusérzékelő: igen
+mellkasöv jelfogadó: nem
+mellkasöv: nem
+méretek: h112 x sz48 x m115 cm
+ülés magassága: 87 - 99 cm
+csomagolás méretei: h104 x sz23 x m85 cm
+terhelhetőség: 100 kg
+maximális felhasználói magasság: 190 cm
+súly: 28 kg
+áramforrás: N/A
+kategória: HC (EN957)
+használat: otthoni]]></Description>
+		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/19886-2.jpg]]></ImageUrl>
+		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/19886-2_altpic_1.jpg]]></ImageUrl2>
+		<ImageUrl3><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/19886-2_altpic_2.jpg]]></ImageUrl3>
+		<ImageUrl4><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/19886-2_altpic_3.jpg]]></ImageUrl4>
+		<ImageUrl5><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/19886-2_altpic_4.jpg]]></ImageUrl5>
+		<ImageUrl6><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/19886-2_altpic_5.jpg]]></ImageUrl6>
+		<ImageUrl7><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/19886-2_altpic_6.jpg]]></ImageUrl7>
+		<ImageUrl8><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/19886-2_altpic_7.jpg]]></ImageUrl8>
+		<ImageUrl9><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/19886-2_altpic_8.jpg]]></ImageUrl9>
+		<ImageUrl10><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/19886-2_altpic_9.jpg]]></ImageUrl10>
+		<DeliveryTime>4 munkanap</DeliveryTime>
+		<DeliveryCost><![CDATA[4000 Ft]]></DeliveryCost>
+		<FreeDelivery>0</FreeDelivery>
+		<Oversize>0</Oversize>
+		<Weight>28 kg</Weight>
+		<Warranty>12</Warranty>
+		<BasketDisabled>0</BasketDisabled>
+		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
+		<Attributes>
+			<Attribute>
+				<Attribute_name><![CDATA[Teherbírás]]></Attribute_name>
+				<Attribute_value><![CDATA[100 kg]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Ellenállási rendszer típusa]]></Attribute_name>
+				<Attribute_value><![CDATA[kézi]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Lendkerék]]></Attribute_name>
+				<Attribute_value><![CDATA[6 kg]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
+				<Attribute_value><![CDATA[Dörzsfék]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Súly]]></Attribute_name>
+				<Attribute_value><![CDATA[28 kg]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Telefon - táblagéptartó van?]]></Attribute_name>
+				<Attribute_value><![CDATA[Igen]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Méret]]></Attribute_name>
+				<Attribute_value><![CDATA[h112 x sz48 x m115 cm]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Felhasználás módja]]></Attribute_name>
+				<Attribute_value><![CDATA[otthoni]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Mérések]]></Attribute_name>
+				<Attribute_value><![CDATA[az idő, az aktuális és a teljes távolság, a kalória, a pulzusszám]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Termék szélessége összeszerelés után]]></Attribute_name>
+				<Attribute_value><![CDATA[48 cm]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Termék hossza összeszerelés után]]></Attribute_name>
+				<Attribute_value><![CDATA[112 cm]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Termék magassága összeszerelés után]]></Attribute_name>
+				<Attribute_value><![CDATA[115 cm]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Doboz mérete]]></Attribute_name>
+				<Attribute_value><![CDATA[h104 x sz23 x m85 cm]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
@@ -29536,8 +29578,8 @@ Audio bemenet (mp3): ----]]></Description>
 		<Name><![CDATA[HC Home Fitness AC Plus futópad]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/hc-home-fitness-ac-plus-ta2851b-futopad]]></ProductUrl>
-		<Price>649900</Price>
-		<NetPrice>511732</NetPrice>
+		<Price>799900</Price>
+		<NetPrice>629843</NetPrice>
 		<ProductNumber><![CDATA[TA2851B]]></ProductNumber>
 		<EanCode>5999862765965</EanCode>
 		<Description><![CDATA[HC Home Fitness AC Plus TA2851B – Ipari AC Motoros Teljesítmény Otthoni Használatra
@@ -39781,8 +39823,8 @@ Teljes körű garancia: 2 év]]></Description>
 		<Name><![CDATA[HC Home Fitness ET1801B - 130 kg teherbírású okos futópad (5 LE)]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/hc-home-fitness-et1801b-okos-futopad-130kg]]></ProductUrl>
-		<Price>549900</Price>
-		<NetPrice>432992</NetPrice>
+		<Price>599900</Price>
+		<NetPrice>472362</NetPrice>
 		<ProductNumber><![CDATA[ET1801B]]></ProductNumber>
 		<EanCode>5999862765491</EanCode>
 		<Description><![CDATA[1. Erő és hatékonyság: 3.5 LE folyamatos teljesítmény
@@ -41154,136 +41196,6 @@ Garancia: 3 év általános garancia]]></Description>
 			<Attribute>
 				<Attribute_name><![CDATA[Felhasználás módja]]></Attribute_name>
 				<Attribute_value><![CDATA[OTTHONI]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
-				<Attribute_value><![CDATA[BIDx15]]></Attribute_value>
-			</Attribute>
-		</Attributes>
-	</Product>
-	<Product>
-		<Identifier><![CDATA[RVFR-10121GRZ]]></Identifier>
-		<Manufacturer><![CDATA[Reebok]]></Manufacturer>
-		<Name><![CDATA[Reebok Floatride FR20 elektromos futópad (ZÖLD)]]></Name>
-		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
-		<ProductUrl><![CDATA[https://futopadoutlet.hu/Reebok-Floatride-FR20-elektromos-futopad]]></ProductUrl>
-		<Price>249900</Price>
-		<NetPrice>196772</NetPrice>
-		<ProductNumber><![CDATA[RVFR-10121GRZ]]></ProductNumber>
-		<Description><![CDATA[Reebok Floatride FR20 elektromos futópad
-A Reebok Floatride FR20 speciális, hatpontos csillapítási rendszerrel ellátott futópad. A motorosan állítható dőlésszög futás közben, a konzolról vagy a kapaszkodóról vezérelhető, legfeljebb 12%-ig. A stabil futópad sebessége 0,1 km/h-s lépésekben állítható, akár 18 km/h-ig.
-A Dark Shadow akril LED-kijelző Bluetooth-alkalmazással kapcsolható össze. Megjeleníti a sebességet, a megtett távolságot, az eltelt időt, az aktuális programot, a dőlésszöget és az elégetett kalóriát. A kapaszkodóba épített pulzusmérővel pulzusalapú edzés is végezhető. A vázszerkezet nem összecsukható; a futópad mozgatását az alján található kerekek segítik.
-A futópad összeszereléssel és üzembe helyezéssel is megrendelhető.
-Zwift és Kinomap alkalmazások
-A Zwift alkalmazással telefonról irányítható a gép, virtuális környezetben edzhet, célokat és edzésterveket állíthat be, más felhasználókkal edzhet, és saját avatart hozhat létre. A Kinomap videós útvonalakat kínál a világ különböző pontjairól, térképes kereséssel és akár négy résztvevős közös edzéssel.
-A termék üzembe helyezése magában foglalja az ellenőrzést és beállítást, a futószőnyeg igazítását, az első szilikonolajozást, a kiegészítők, pulzusérzékelők, hangszórók és gombok tesztelését, valamint a motor és az emelőmotor ellenőrzését. A munkához jó minőségű zsírt és hézagoló elemeket használunk, majd a terméket visszacsomagoljuk eredeti dobozába. Az összeszerelés díja 19 900 Ft.
-Műszaki adatok
-Termékazonosítás
-Márka: Reebok
-Modellnév: Floatride FR20 elektromos (ZÖLD)
-Cikkszám: RVFR-10121GRZ
-Szín: Fekete
-Típus: Motoros
-Felhasználási kategória: Otthoni
-Tanúsítványok: TÜV és GS által bevizsgált; CE, ROHS, EN957
-Motor és sebesség
-Motor folyamatos teljesítménye: 2,25 LE
-Motor csúcsteljesítménye: 3 LE
-Minimális sebesség: 1 km/h a paramétertáblázat szerint
-Maximális sebesség: 18 km/h
-Sebességállítás léptéke: 0,1 km/h
-Sebesség vezérlése: Kapaszkodógombokkal és konzol-gyorsgombokkal
-Futófelület és mechanika
-Futófelület mérete: 140 × 46 cm
-Futószalag vastagsága: 1,6 mm
-Ízületkímélés: Hatpontos rezgéscsillapító rendszer; a forrástáblázat dupla ízületkímélő rendszert is említ
-Maximális dőlésszög: 12%
-Dőlésszög vezérlése: Konzolról és kapaszkodóról, gyorsgombokkal
-Vázszerkezet: Nem összecsukható
-Programrendszer és mérés
-Előre beállított programok: 36
-Manuális program: 1 a leírás szerint; a forrástáblázat 3-at említ
-Célprogramok: 3
-Sebesség- és dőlésszög-gyorsgombok: Vannak
-Pulzusmérés: Markolati pulzusmérővel
-Testtömeg: Legfeljebb 120 kg
-Kijelző és csatlakozás
-Kijelző típusa: Dark Shadow akril LED-kijelző
-Kijelzett adatok: Dőlésszög, idő, kalória, pulzus, sebesség, távolság és aktuális program
-Bluetooth: Van
-Alkalmazás-kompatibilitás: Zwift és Kinomap
-Audio bemenet: Van
-Hangszóró: Van
-Operációs rendszer követelménye: Android 7.0 vagy újabb; iOS 8.0 vagy újabb
-Bluetooth-követelmény: 4.0 vagy újabb
-Zwift funkciói: Telefonos vezérlés, 3D virtuális edzés, cél- és edzésterv-beállítás, online edzés, avatarkészítés
-Kinomap funkciói: Videókeresés és szűrés; térkép, emelkedési profil, leírás és edzésadatok megjelenítése; közös edzés; eredmények megosztása; ranglista és GPS-videó feltöltése
-Méretek és általános adatok
-Tömeg: 72 kg
-Összeszerelt méret: 177 × 69 × 115 cm
-Mozgatás: Beépített kerekekkel
-Gyártói garancia: 12 hónap
-Üzembe helyezés díja: 19 900 Ft]]></Description>
-		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/RVFR-10121GRZ.jpg]]></ImageUrl>
-		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/RVFR-10121GRZ_altpic_1.jpg]]></ImageUrl2>
-		<ImageUrl3><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/RVFR-10121GRZ_altpic_2.jpg]]></ImageUrl3>
-		<ImageUrl4><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/RVFR-10121GRZ_altpic_3.jpg]]></ImageUrl4>
-		<ImageUrl5><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/RVFR-10121GRZ_altpic_4.jpg]]></ImageUrl5>
-		<ImageUrl6><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/RVFR-10121GRZ_altpic_5.jpg]]></ImageUrl6>
-		<ImageUrl7><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/RVFR-10121GRZ_altpic_6.jpg]]></ImageUrl7>
-		<ImageUrl8><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/RVFR-10121GRZ_altpic_7.jpg]]></ImageUrl8>
-		<ImageUrl9><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/RVFR-10121GRZ_altpic_8.jpg]]></ImageUrl9>
-		<ImageUrl10><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/RVFR-10121GRZ_altpic_9.jpg]]></ImageUrl10>
-		<DeliveryTime>4 munkanap</DeliveryTime>
-		<Oversize>0</Oversize>
-		<Weight>72 kg</Weight>
-		<Warranty>12</Warranty>
-		<BasketDisabled>0</BasketDisabled>
-		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
-		<Attributes>
-			<Attribute>
-				<Attribute_name><![CDATA[Teherbírás]]></Attribute_name>
-				<Attribute_value><![CDATA[120 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Futófelület mérete]]></Attribute_name>
-				<Attribute_value><![CDATA[140 x 46 cm]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Motor teljesítmény]]></Attribute_name>
-				<Attribute_value><![CDATA[2,25 LE]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Dőlésszög]]></Attribute_name>
-				<Attribute_value><![CDATA[12% elektromos dőlésszög]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Végsebesség]]></Attribute_name>
-				<Attribute_value><![CDATA[18 km/h]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Programok száma]]></Attribute_name>
-				<Attribute_value><![CDATA[24]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Súly]]></Attribute_name>
-				<Attribute_value><![CDATA[72 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Telefon - táblagéptartó van?]]></Attribute_name>
-				<Attribute_value><![CDATA[Igen]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Felhasználás módja]]></Attribute_name>
-				<Attribute_value><![CDATA[Otthoni]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Futófelület szélessége]]></Attribute_name>
-				<Attribute_value><![CDATA[46 cm]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Futófelület hossza]]></Attribute_name>
-				<Attribute_value><![CDATA[140 cm]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
