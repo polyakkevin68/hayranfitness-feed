@@ -129,11 +129,11 @@ A futófelület automatikus kenését biztosító rendszer]]></Description>
 		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/OSC4.jpg]]></ImageUrl>
 		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/OSC4_altpic_1.jpg]]></ImageUrl2>
 		<ImageUrl3><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/OSC4_altpic_2.jpg]]></ImageUrl3>
-		<DeliveryTime>4 munkanap</DeliveryTime>
+		<DeliveryTime>NO</DeliveryTime>
 		<Oversize>0</Oversize>
 		<Weight>84 kg</Weight>
 		<Warranty>12</Warranty>
-		<BasketDisabled>0</BasketDisabled>
+		<BasketDisabled>1</BasketDisabled>
 		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
 		<Attributes>
 			<Attribute>
@@ -26224,63 +26224,6 @@ Teljes körű garancia: 2 év]]></Description>
 			<Attribute>
 				<Attribute_name><![CDATA[Hajtás]]></Attribute_name>
 				<Attribute_value><![CDATA[Lépcsőzőgép]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
-				<Attribute_value><![CDATA[BIDx15]]></Attribute_value>
-			</Attribute>
-		</Attributes>
-	</Product>
-	<Product>
-		<Identifier><![CDATA[8997GY-1]]></Identifier>
-		<Manufacturer><![CDATA[Robust]]></Manufacturer>
-		<Name><![CDATA[Robust Delta 100 lapsúlyos fitnesz center]]></Name>
-		<Category><![CDATA[Sport > Fitnesz > Kondigép, multifunkciós edzőgép]]></Category>
-		<ProductUrl><![CDATA[https://futopadoutlet.hu/Robust-Delta-100-lapsulyos-fitnesz-center]]></ProductUrl>
-		<Price>299900</Price>
-		<NetPrice>236142</NetPrice>
-		<ProductNumber><![CDATA[8997GY-1]]></ProductNumber>
-		<Description><![CDATA[A Robust Delta 100 lapsúlyos fitnesz gép egy sokoldalú és megbízható eszköz, amely minden fontos izomcsoport hatékony edzését biztosítja. Masszív acélszerkezete és ergonomikus kialakítása hosszú élettartamot és biztonságos használatot garantál, miközben a kényelmes, strapabíró kárpitozás maximális komfortot nyújt. A beépített 100 kg-os lapsúly rendszer lehetővé teszi, hogy mindenki megtalálja a számára ideális terhelést – legyen szó kezdő sportolóról vagy haladóról. A gép mellnyomó és hátlehúzó modulja a felsőtestet formálja, a bicepsz és tricepsz állomás a karokat erősíti, míg a lábtoló és lábhajlító egység az alsótestet dolgoztatja meg. Kompakt kialakítása miatt otthon, nappaliban vagy akár a garázsban is könnyedén elfér, így bárki számára elérhető az edzőtermi élmény. A Robust Delta 100 használata maximum 120 kg testsúlyú felhasználóknak ajánlott, így biztonságosan nyújt sokoldalú edzési lehetőséget.
-A Robust Delta 100 lapsúlyos fitnesz center a megbízhatóság, kényelem és hatékonyság tökéletes kombinációja.
-Műszaki adatok
-Termékadatok
-Edzésmódok: Hasizom gyakorlatok-hasprés, bicepszpad, fekvenyomás, hátgép széles lehúzóval, lábhajlítás-lábfeszítés, military press, vállból nyomás, tricepsz lehúzás, Lábtoló gép
-Beépített lapsúy: 100 kg, 17 db 5,7 kg-os lapsúly + 1 db 3,3 kg-os ellenállás 100 kg
-Egyéb: Állítható bicepszpad, Rövid és széles fogyantyú, Tricepszkötél
-Max terhelhetőség: 120 kg
-Méret: 186 x 108 x 205 cm
-Méret csomagolva: 1: 187 x 50 x 21 cm (56 kg)2: 98 x 45 x 26 cm (34 kg)3: 42 x 21 x 32 cm (32 kg)4: 42 x 21 x 32 cm (36 kg)5: 42 x 21 x 32 cm (36 kg)
-Nettó súly: 174 kg
-Bruttó súly: 194 kg
-Felhasználási környezet: Otthoni-Családi
-Megmozgatott izomcsoportok: Hát, Has, Váll, Láb, Mell, Kar
-Hatásfok: Keringési rendszer: alacsonySzív: alacsonyZsírégetés: közepesIzomtömeg növelés: magasIzomerő fejlesztés: közepes
-Márka: Robust
-Garancia: 3 év általános garancia]]></Description>
-		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/8997GY-1.jpg]]></ImageUrl>
-		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/8997GY-1_altpic_1.jpg]]></ImageUrl2>
-		<ImageUrl3><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/8997GY-1_altpic_2.jpg]]></ImageUrl3>
-		<ImageUrl4><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/8997GY-1_altpic_3.jpg]]></ImageUrl4>
-		<ImageUrl5><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/8997GY-1_altpic_4.jpg]]></ImageUrl5>
-		<ImageUrl6><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/8997GY-1_altpic_5.jpg]]></ImageUrl6>
-		<DeliveryTime>NO</DeliveryTime>
-		<Oversize>0</Oversize>
-		<Weight>190 kg</Weight>
-		<Warranty>36</Warranty>
-		<BasketDisabled>1</BasketDisabled>
-		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
-		<Attributes>
-			<Attribute>
-				<Attribute_name><![CDATA[Teherbírás]]></Attribute_name>
-				<Attribute_value><![CDATA[120 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Súly]]></Attribute_name>
-				<Attribute_value><![CDATA[194 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Felhasználás módja]]></Attribute_name>
-				<Attribute_value><![CDATA[Otthoni]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
