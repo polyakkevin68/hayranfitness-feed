@@ -10121,9 +10121,30 @@ Garancia: 2 év általános garancia]]></Description>
 		<ImageUrl9><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/K8748P_altpic_8.jpg]]></ImageUrl9>
 		<DeliveryTime>4 munkanap</DeliveryTime>
 		<Oversize>0</Oversize>
+		<Warranty>24</Warranty>
 		<BasketDisabled>0</BasketDisabled>
 		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
 		<Attributes>
+			<Attribute>
+				<Attribute_name><![CDATA[Teherbírás]]></Attribute_name>
+				<Attribute_value><![CDATA[135 kg]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Max terhelhetőség]]></Attribute_name>
+				<Attribute_value><![CDATA[135 kg]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Ellenállási rendszer típusa]]></Attribute_name>
+				<Attribute_value><![CDATA[Elektromos/Mágnesfékes]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Lendkerék]]></Attribute_name>
+				<Attribute_value><![CDATA[14 kg]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
+			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
 				<Attribute_value><![CDATA[BIDx15]]></Attribute_value>
