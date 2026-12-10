@@ -14076,8 +14076,24 @@ Teljes körű garancia: 36 hónap / 3 év]]></Description>
 				<Attribute_value><![CDATA[130 kg]]></Attribute_value>
 			</Attribute>
 			<Attribute>
+				<Attribute_name><![CDATA[Futófelület mérete]]></Attribute_name>
+				<Attribute_value><![CDATA[140 x 51 cm]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Motor teljesítmény]]></Attribute_name>
+				<Attribute_value><![CDATA[3,5 LE]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Végsebesség]]></Attribute_name>
+				<Attribute_value><![CDATA[20 km/h]]></Attribute_value>
+			</Attribute>
+			<Attribute>
 				<Attribute_name><![CDATA[Programok száma]]></Attribute_name>
 				<Attribute_value><![CDATA[24]]></Attribute_value>
+			</Attribute>
+			<Attribute>
+				<Attribute_name><![CDATA[Méret]]></Attribute_name>
+				<Attribute_value><![CDATA[183 x 80 x 144 cm]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
@@ -18793,8 +18809,8 @@ Teljes körű garancia: 3 év]]></Description>
 		<Name><![CDATA[HC Home Fitness T-PRO futópad]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-Home-Fitness-T-PRO-futopad]]></ProductUrl>
-		<Price>499900</Price>
-		<NetPrice>393622</NetPrice>
+		<Price>399900</Price>
+		<NetPrice>314882</NetPrice>
 		<ProductNumber><![CDATA[T520U]]></ProductNumber>
 		<EanCode>5999579690116</EanCode>
 		<Description><![CDATA[HC Home Fitness T-PRO – Csúcsteljesítmény az Otthoni Futásban
@@ -21413,6 +21429,7 @@ A HC Home Fitness LD6001 multifunkciós otthoni edzőgép stabil, lapsúlyos ren
 Változatos teljes testes edzés
 A gép lapsúlyos rendszere egyszerű és biztonságos ellenállásállítást tesz lehetővé. A 12 darab, egyenként 6 kg-os súlytárcsa összesen 72 kg lapsúlyt biztosít; a csigás áttétel révén az érzékelhető ellenállás akár 115 kg is lehet. A fokozatosan növelhető terhelés kezdők és rendszeresen edzők számára is használható.
 Hátlehúzás, mellnyomás, mellközelítés, lábnyújtás, bicepsz- és tricepszgyakorlatok is végezhetők vele, így a hát, a mell, a váll, a kar és a láb főbb izomcsoportjai egyetlen géppel edzhetők.
+A gép lábtoló résszel is rendelkezik, így tényleg egésztestes edzést tud elvégezni egyetlen kondigéppel.
 Az állítható háttámla és a párnázott ülő- és támasztófelületek kényelmesebbé teszik az edzést. A 138 kg-os nettó tömeg stabilitást biztosít, a maximális felhasználói terhelhetőség pedig 120 kg.
 A 181 × 103 × 205 cm-es gép teljes testes edzéshez kínál többféle lehetőséget anélkül, hogy több különálló fitneszgépre lenne szükség. Használatával időjárástól, edzőtermi nyitvatartástól és utazástól függetlenül végezhetők otthoni erősítő edzések.
 Edzésfunkciók
@@ -24272,130 +24289,6 @@ Vázszerkezet garanciája: 10 év]]></Description>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
 				<Attribute_value><![CDATA[8 fokozatú permanent mágnes]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Felhasználás módja]]></Attribute_name>
-				<Attribute_value><![CDATA[OTTHONI]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
-				<Attribute_value><![CDATA[BIDx15]]></Attribute_value>
-			</Attribute>
-		</Attributes>
-	</Product>
-	<Product>
-		<Identifier><![CDATA[23TBE60000]]></Identifier>
-		<Manufacturer><![CDATA[Tunturi]]></Manufacturer>
-		<Name><![CDATA[Tunturi Signature E60 szobakerékpár]]></Name>
-		<Category><![CDATA[Sport > Fitnesz > Szobakerékpár]]></Category>
-		<ProductUrl><![CDATA[https://futopadoutlet.hu/23TBE60000_szobakerekpar]]></ProductUrl>
-		<Price>349900</Price>
-		<NetPrice>275512</NetPrice>
-		<ProductNumber><![CDATA[23TBE60000]]></ProductNumber>
-		<Description><![CDATA[A megrendelt terméket akár összeszerelt állapotban is kiszállítjuk önnek.
-Tunturi Signature E60 szobakerékpár:
-Leírás
-A Tunturi Signature E60 szobakerékpár ideális mindazok számára, akik szeretik a kihívásokat és a változatosságot. 26 programmal és 48 ellenállási fokozattal a szobakerékpár többféle lehetőséget kínál mind a hobbi, mind a rendszeresen edző lelkes sportolók számára. A Signature E60 Comfort+ üléssel és Bluetooth kapcsolattal rendelkező intelligens (AI) monitorral van ellátva, az összes paraméter áttekinthetősége és a személyre szabott edzésprogramok érdekében.
-A Tunturi Signature E60 szobakerékpár előnyei
-Szervomotoros mágneses fék, amely precízen vált a 48 ellenállási szint között.
-Multigrip+ kormány, mely kényelmes kormány fogást biztosít a felhasználó részére.
-Extra nagy Comfort+ ülés a maximális kényelemért.
-Comfort+ kiegyensúlyozott pedálok a megfelelő lábegyensúlyért edzés közben és a könnyű felszállás érdekében.
-Bluetoothos monitor az összes edzésparaméterrel és a személyre szabott (AI) edzésprogramokkal.
-A Signature E60 karbantartásmentes mágneses fékkel rendelkezik. Az ellenállási szinteket a szobakerékpár lendkerekére ható mágneses erő határozza meg. A permanens mágnes mozgatását egy szervomotor végzi. Ez azt jelenti, hogy nem kell extra erőt kifejtened az ellenállás megváltoztatásához. Ehelyett elegendő a monitor terhelésszabályzó gombjának elforgatása. A szervomotor átveszi az irányítást.
-A Bluetooth kapcsolaton keresztül párosítható különböző vizuális alkalmazásokkal, például a Zwifttel és a Tunturi Routes-szal. Ez még nagyobb kihívás élményt jelent az edzés során. A Tunturi Routes segítségével mindig hozzáférhetsz 15 ingyenes videós útvonalhoz, a fizetős verzió pedig hozzáférést biztosít például online edzésekhez, kihívásokhoz és versenyekhez. Ha az iConsole+ alkalmazást csatlakoztatod az E60-hoz, a mesterséges intelligencia személyre szabott edzésprogramot készít számodra az edzési eredményeid alapján. Így mindig a saját határaid között és személyes edzési célokkal edzhetsz.
-Az E60 Multigrip+ kormánya többféle pozícióban állítható. Ez azt jelenti, hogy milliméter pontossággal beállíthatod a kormányt és mindig a legkényelmesebb edzéspozícióban lehetsz, a szabadidős (magas) pozíciótól a sportos (közepes) és a verseny (alacsony) pozíción át. A kormányon lévő pulzusmérők kényelmesen közel vannak, így több lehetőséged van arra, hogy karodat a legkényelmesebb pozícióban tartsd. A csúszásgátló bevonat biztosítja, hogy a kezed soha ne csússzon le a kormányról.
-A termék táblagépet nem tartalmaz!
-Üzembe helyezés:
-Az üzembe helyezés magába foglalja a termékek precíz ellenőrzését, tökéletes beállítást az egyenletes és akadásmentes használathoz. Első szilikon zsírozást, komplett átvizsgálása a kiegészitő elemeknek pulzus érzékelők tesztje, összes gomb kipróbálása, Kimondottan magas minőségű zsírt és hézagoló elemeket használunk összerakáskor a sok éves nyikorgás mentes használat érdekében. Ezt Követően a terméket visszacsomagoljuk eredeti dobozába.
-A termék összeszerelésének díja 14900 Ft
-TERMÉK AZONOSÍTÁS
-Márka: Tunturi
-Modellnév: Tunturi Signature E60 szobakerékpár
-Cikkszám: 23TBE60000
-Szín: Nincs
-Típus: Szobakerékpár
-Felhasználási kategória: Otthoni-Családi
-EN957 besorolás: Van
-Tanúsítványok: TÖV, GS, ROHS, CE
-ELLENÁLLÁS & TELJESÍTMÉNY
-Meghajtás: Permanens mágnes
-Lendkerék súlya: 14 kg-os lendítő kerék
-Ellenállási szintek: 48 programok
-Ellenállás állítás: Elektromos
-MÉRÉSI FUNKCIÓ
-Markolati pulzusmérés: Van
-Mellkasi öv vevő: Van
-KIJELZŐ & PROGRAMRENDSZER
-Kijelző típusa: LCD
-Dönthető képernyő: Igen
-Kijelzett adatok: Nehézségi szint, Fordulatszám, Idő, Kalória, Programdiagramm, Pulzus, Sebesség, Távolság, Teljesítmény (Watt)
-Beépített programok száma összesen: Pulzusmegnyugvás mérés, 26 beépített program, 1 gyorsindítás, 1 idő-cél, 1 távolság-cél, 1 kalória-cél, 1 testzsír/BMI, 1 watt, 4 pulzusprogram, 4 felhasználói program 12 előre beállított program
-MULTIMÉDIA & KAPCSOLAT
-USB port: Van
-Telefon töltő: Van
-Bluetooth: Van
-Tablet/Okostelefon tartó: Van
-Applikáció kompatibilitás: Iconsole+, Kinomap, Tunturi Routes
-KIALAKÍTÁS
-Szállítókerekek: Van
-Szintezés: Van
-Állítható ülés: Van
-Állítható markolat: Van
-Kulacs tartó: Nincs
-Zajszint: Nincs
-TERHELHETŐSÉG & AJÁNLÁS
-Maximális felhasználói testsúly: 150 kg
-Felhasználási szintje: Nincs
-MÉRETEK & SÚLY
-Méret (összeszerelve): 180 mm Iconsole+, Kinomap, Tunturi Routes 14 kg-os lendítő kerék 150 kg Láb Tunturi 119 x 28 x 68 cm 48 kg 350 Watt Kézp
-Csomagolási méret: 119 x 28 x 68 cm
-Nettó súly: 48 kg
-Bruttó súly: 52 kg
-GARANCIA
-Teljes körű garancia: 3 év]]></Description>
-		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/23TBE60000.jpg]]></ImageUrl>
-		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/23TBE60000_altpic_1.jpg]]></ImageUrl2>
-		<ImageUrl3><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/23TBE60000_altpic_2.jpg]]></ImageUrl3>
-		<ImageUrl4><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/23TBE60000_altpic_3.jpg]]></ImageUrl4>
-		<ImageUrl5><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/23TBE60000_altpic_4.jpg]]></ImageUrl5>
-		<ImageUrl6><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/23TBE60000_altpic_5.jpg]]></ImageUrl6>
-		<ImageUrl7><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/23TBE60000_altpic_6.jpg]]></ImageUrl7>
-		<ImageUrl8><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/23TBE60000_altpic_7.jpg]]></ImageUrl8>
-		<ImageUrl9><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/23TBE60000_altpic_8.jpg]]></ImageUrl9>
-		<ImageUrl10><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/23TBE60000_altpic_9.jpg]]></ImageUrl10>
-		<DeliveryTime>4 munkanap</DeliveryTime>
-		<DeliveryCost><![CDATA[ingyenes]]></DeliveryCost>
-		<FreeDelivery>1</FreeDelivery>
-		<Oversize>0</Oversize>
-		<Weight>52 kg</Weight>
-		<Warranty>36</Warranty>
-		<BasketDisabled>0</BasketDisabled>
-		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
-		<Attributes>
-			<Attribute>
-				<Attribute_name><![CDATA[Teherbírás]]></Attribute_name>
-				<Attribute_value><![CDATA[150 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Ellenállási rendszer típusa]]></Attribute_name>
-				<Attribute_value><![CDATA[Szervomotorral szabályozott permanens mágnes]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Lendkerék]]></Attribute_name>
-				<Attribute_value><![CDATA[14 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Típus]]></Attribute_name>
-				<Attribute_value><![CDATA[Hagyományos]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
-				<Attribute_value><![CDATA[48 fokozatú permanent mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Felhasználás módja]]></Attribute_name>
@@ -38819,8 +38712,8 @@ Teljes körű garancia: 3 év]]></Description>
 		<Name><![CDATA[HC Home Fitness 2001 futópad - 4 LE, Zwift & Kinomap,]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/hc-home-fitness-yket2001bs-futopad-izuletkimelo-bluetooth]]></ProductUrl>
-		<Price>399900</Price>
-		<NetPrice>314882</NetPrice>
+		<Price>349900</Price>
+		<NetPrice>275512</NetPrice>
 		<ProductNumber><![CDATA[YKET2001BS]]></ProductNumber>
 		<EanCode>5999862765538</EanCode>
 		<Description><![CDATA[HC Home Fitness YKET2001BS – Interaktív Edzésélmény 2.5 LE Teljesítménnyel
@@ -40626,71 +40519,6 @@ Márka: HC HOME FITNESS]]></Description>
 		</Attributes>
 	</Product>
 	<Product>
-		<Identifier><![CDATA[KHG480_HC]]></Identifier>
-		<Manufacturer><![CDATA[HC HOME FITNESS]]></Manufacturer>
-		<Name><![CDATA[HC Home Fitness KHG480 - Premium Multi erőkeret kondigép]]></Name>
-		<Category><![CDATA[Sport > Fitnesz > Kondigép, multifunkciós edzőgép]]></Category>
-		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-Fitness-KHG480-HC-Premium-Multi-erokeret-kondig]]></ProductUrl>
-		<Price>299900</Price>
-		<NetPrice>236142</NetPrice>
-		<ProductNumber><![CDATA[KHG480_HC]]></ProductNumber>
-		<EanCode>5999862765026</EanCode>
-		<Description><![CDATA[HC HOME FITNESS Premium Multi erőkeret kondigép:
-A HC HOME FITNESS KHG480_HC Premium Multi erőkeret kondigép segítségével nem csak a test összes izomcsoportját erősíthetjük, hanem mindezt szabad súlyok felhasználása mellett is biztonságosan végezhetjük. Az erőkeret erős acél vázszerkezetén kialakított állítható csigák sok fajta speciális gyakorlat elvégzésére is lehetőséget nyújtanak. Rengeteg gyakorlat végezhető már önmagában is az erőkereten, de egy állítható pad és 220 cm súlyzó rúd beszerzésével még több gyakorlat kivitelezésére nyílik lehetőség. A keret segítségével olyan fontos alapgyakorlatok is végezhetők mint, guggolás, fekvenyomás amelyhez a keret kialakításának köszönhetően edzőpartner jelenléte nélkül is biztonságosan lehet végezni a gyakorlatokat. Eltávolítható lábtámasz lehetővé teszi, hogy a felső pozícióban lévő csiga segítségével mellhez húzást vagy tarkóhoz húzást végezzen egy állítható pad segítségével. Az erőkeret felső összekötő elemén megtalálható egy több fogáspozícióval rendelkező húzódzkodó állomás is. Súly – és rúdtartó elemek is megtalálhatók a kereten, így a lehető legpraktikusabban lehetséges tárolni az edzéshez szükséges kiegészítőket.
-Műszaki tulajdonságok
-- Keresztcsiga A csigák golyós csapágyazásának köszönhetően a mozgásfolyamat mindvégig folyamatos és gördülékeny
-- Biztonsági rögzítők Extra védelem UHMW(Ultra High Molecular Weight). Állítható 13 szinten.
-- Erősített vázszerkezet Téglalap alakú 50×70 mm – vastagság 2/2,5 mm és négyzet alakú 50×50 mm – vastagság 3 mm.
-- Guggoló keret
-- A felhasználó maximális testtömege: 160 kg.
-- Kombinált gép összeszerelt mérete: 192 x 170 x 216 cm
-- Kombinált gép önsúllya: 145 kg.
-- A kombinált gép garanciája: 36 hónap
-Műszaki adatok
-Termékadatok
-Méret: 192 x 170 x 216 cm
-Nettó súly: 128 kg
-Max terhelhetőség: 500 kg
-Méret csomagolva: 230 x 90 x 58 cm
-Bruttó súly: 145 kg
-Egyéb: Erős acélváz, Gumirozott fogantyú
-Felhasználási környezet: Otthoni-Családi
-Megmozgatott izomcsoportok: HátHasVállLábMellKar
-Hatásfok: Keringési rendszer: alacsonySzív: alacsonyZsírégetés: közepesIzomtömeg növelés: magasIzomerő fejlesztés: közepes
-Garancia: 3 év teljes körű
-Márka: HC HOME FITNESS]]></Description>
-		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/KHG480_HC.jpg]]></ImageUrl>
-		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/KHG480_HC_altpic_1.jpg]]></ImageUrl2>
-		<DeliveryTime>NO</DeliveryTime>
-		<Oversize>0</Oversize>
-		<Weight>145 kg</Weight>
-		<Warranty>36</Warranty>
-		<BasketDisabled>1</BasketDisabled>
-		<MaxCPCMultiplier>BIDx1</MaxCPCMultiplier>
-		<Attributes>
-			<Attribute>
-				<Attribute_name><![CDATA[Teherbírás]]></Attribute_name>
-				<Attribute_value><![CDATA[500 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Súly]]></Attribute_name>
-				<Attribute_value><![CDATA[145 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Felhasználás módja]]></Attribute_name>
-				<Attribute_value><![CDATA[Professziónális/Otthoni]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[A márka származási helye]]></Attribute_name>
-				<Attribute_value><![CDATA[Magyarország]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
-				<Attribute_value><![CDATA[BIDx15]]></Attribute_value>
-			</Attribute>
-		</Attributes>
-	</Product>
-	<Product>
 		<Identifier><![CDATA[VF5100]]></Identifier>
 		<Manufacturer><![CDATA[Vector]]></Manufacturer>
 		<Name><![CDATA[Vector Fitness 5100 professzionális elliptical]]></Name>
@@ -42319,8 +42147,8 @@ A csúcsminőségű Bowflex 4.1S állítható pad az otthoni használatra tervez
 		<Name><![CDATA[HC Home Fitness EUROSTILE futópad – 7 LE futópad 140 kg teherbírással és extra stabilitással]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-HOME-FITNESS-EUROSTILE-futopad]]></ProductUrl>
-		<Price>899900</Price>
-		<NetPrice>708583</NetPrice>
+		<Price>799900</Price>
+		<NetPrice>629843</NetPrice>
 		<ProductNumber><![CDATA[K9520]]></ProductNumber>
 		<EanCode>5999862765118</EanCode>
 		<Description><![CDATA[️ 1. Félprofesszionális Stabilitás és Ízületvédelem
@@ -46894,8 +46722,8 @@ Teljes körű garancia: 2 év]]></Description>
 		<Name><![CDATA[HC Home Fitness HS302C Vízellenállású evezőpad]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Evezőgép]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-Home-Vizellenallasu-evezopad]]></ProductUrl>
-		<Price>199900</Price>
-		<NetPrice>157402</NetPrice>
+		<Price>249900</Price>
+		<NetPrice>196772</NetPrice>
 		<ProductNumber><![CDATA[HS302C]]></ProductNumber>
 		<EanCode>5999862765675</EanCode>
 		<Description><![CDATA[Tapasztald meg az igazi evezés élményét - mintha vízen lennél
@@ -48764,8 +48592,8 @@ Teljes körű garancia: 36 hónap/3 év]]></Description>
 		<Name><![CDATA[Reebok GT40 TFT Futópad]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/7858183_futopad]]></ProductUrl>
-		<Price>249900</Price>
-		<NetPrice>196772</NetPrice>
+		<Price>199900</Price>
+		<NetPrice>157402</NetPrice>
 		<ProductNumber><![CDATA[7858183]]></ProductNumber>
 		<Description><![CDATA[Reebok GT40s futópad
 A Reebok GT40S futópad segíthet céljaid elérésében, akár fogyni, akár erőnlétet fejleszteni szeretnél. A 2 LE-s motorral hajtott futópad leírás szerint akár 16 km/h sebességre képes, a dőlésszög pedig elektromosan, legfeljebb 12%-ig állítható. A ONE sorozatú ütéscsillapító szilikonpárnák három zónája a futási technikához igazodik, és segít elnyelni az ütéseket.
@@ -49706,8 +49534,8 @@ Teljes körű garancia: 3 év]]></Description>
 		<Name><![CDATA[Reebok Jet200 Futópad]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/4891_futopad]]></ProductUrl>
-		<Price>299900</Price>
-		<NetPrice>236142</NetPrice>
+		<Price>249900</Price>
+		<NetPrice>196772</NetPrice>
 		<ProductNumber><![CDATA[4891]]></ProductNumber>
 		<Description><![CDATA[A megrendelt terméket akár összeszerelt állapotban is kiszállítjuk önnek.
 Reebok Jet200 futópad:
@@ -49794,9 +49622,9 @@ Bruttó súly: 94 kg
 EGYÉB
 Doboz tartalma: biztonsági kulcs, tápkábel, összeszereléshez szükséges csavarok, szerszámok, használati és összeszerelés útmutató.
 GARANCIA
-Váz garancia: 3 év
-Motor garancia: 3 év
-Teljes körű garancia: 3 év]]></Description>
+Váz garancia: 1 év
+Motor garancia: 1 év
+Teljes körű garancia: 1 év]]></Description>
 		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/4891.jpg]]></ImageUrl>
 		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/4891_altpic_1.jpg]]></ImageUrl2>
 		<ImageUrl3><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/4891_altpic_2.jpg]]></ImageUrl3>
@@ -49812,7 +49640,7 @@ Teljes körű garancia: 3 év]]></Description>
 		<FreeDelivery>1</FreeDelivery>
 		<Oversize>0</Oversize>
 		<Weight>92 kg</Weight>
-		<Warranty>36</Warranty>
+		<Warranty>12</Warranty>
 		<BasketDisabled>0</BasketDisabled>
 		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
 		<Attributes>
