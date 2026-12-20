@@ -14511,9 +14511,9 @@ kijelző: igen
 pulzusérzékelő: igen
 mellkasöv jelfogadó: nem
 mellkasöv: nem
-méretek: h112 x sz48 x m115 cm
+méretek: 112 x 48 x 115 cm
 ülés magassága: 87 - 99 cm
-csomagolás méretei: h104 x sz23 x m85 cm
+csomagolás méretei: 104 x 23 x 85 cm
 terhelhetőség: 100 kg
 maximális felhasználói magasság: 190 cm
 súly: 28 kg
@@ -14566,7 +14566,7 @@ Garancia: 1 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Méret]]></Attribute_name>
-				<Attribute_value><![CDATA[h112 x sz48 x m115 cm]]></Attribute_value>
+				<Attribute_value><![CDATA[112 x 48 x 115 cm]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Felhasználás módja]]></Attribute_name>
@@ -14574,7 +14574,7 @@ Garancia: 1 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Mérések]]></Attribute_name>
-				<Attribute_value><![CDATA[az idő, az aktuális és a teljes távolság, a kalória, a pulzusszám]]></Attribute_value>
+				<Attribute_value><![CDATA[az idő, távolság, kalória, pulzus]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Termék szélessége összeszerelés után]]></Attribute_name>
@@ -45430,7 +45430,7 @@ Csomagolási méret: 115 × 25 × 77 cm
 Nettó súly: 20,5 kg
 Bruttó súly: 25,5 kg
 Garancia
-Teljes körű garancia: 1 év]]></Description>
+Teljes körű garancia: 2 év]]></Description>
 		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/KH812.jpg]]></ImageUrl>
 		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/KH812_altpic_1.jpg]]></ImageUrl2>
 		<ImageUrl3><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/KH812_altpic_2.jpg]]></ImageUrl3>
@@ -45442,7 +45442,7 @@ Teljes körű garancia: 1 év]]></Description>
 		<FreeDelivery>1</FreeDelivery>
 		<Oversize>0</Oversize>
 		<Weight>40 kg</Weight>
-		<Warranty>12</Warranty>
+		<Warranty>24</Warranty>
 		<BasketDisabled>0</BasketDisabled>
 		<MaxCPCMultiplier>BIDx1</MaxCPCMultiplier>
 		<Attributes>
