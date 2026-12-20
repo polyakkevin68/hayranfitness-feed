@@ -5568,7 +5568,7 @@ Garancia: 3 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -5970,7 +5970,7 @@ Garancia: 3 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -6106,7 +6106,7 @@ Garancia: 3 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[levegő, mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Mágnes + Légellenállás]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -6233,7 +6233,7 @@ Garancia: 2 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -6364,7 +6364,7 @@ Garancia: 2 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -6572,7 +6572,7 @@ Garancia: 3 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[légfék, mágneses fék]]></Attribute_value>
+				<Attribute_value><![CDATA[Mágnes + Légellenállás]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -6706,7 +6706,7 @@ Garancia: 3 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[levegős, mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Mágnes + Légellenállás]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -10282,7 +10282,7 @@ Garancia: 3 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -14229,8 +14229,8 @@ Teljes körű garancia: 3 év]]></Description>
 		<Name><![CDATA[HC Home Fitness Compact Evezőgép]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Evezőgép]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-Home-Fitness-Compact-Evezogep]]></ProductUrl>
-		<Price>94900</Price>
-		<NetPrice>74724</NetPrice>
+		<Price>125000</Price>
+		<NetPrice>98425</NetPrice>
 		<ProductNumber><![CDATA[YP-V2]]></ProductNumber>
 		<EanCode>5999579690345</EanCode>
 		<Description><![CDATA[1. HC Home Fitness Compact – otthoni evezés 32 ellenállási fokozattal
@@ -14297,10 +14297,11 @@ Teljes körű garancia: 1 év]]></Description>
 		<ImageUrl8><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/YP-V2_altpic_7.jpg]]></ImageUrl8>
 		<ImageUrl9><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/YP-V2_altpic_8.jpg]]></ImageUrl9>
 		<ImageUrl10><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/YP-V2_altpic_9.jpg]]></ImageUrl10>
-		<DeliveryTime>NO</DeliveryTime>
+		<DeliveryTime>4 munkanap</DeliveryTime>
 		<Oversize>0</Oversize>
-		<Warranty>12</Warranty>
-		<BasketDisabled>1</BasketDisabled>
+		<Weight>21 kg</Weight>
+		<Warranty>24</Warranty>
+		<BasketDisabled>0</BasketDisabled>
 		<MaxCPCMultiplier>BIDx1</MaxCPCMultiplier>
 		<Attributes>
 			<Attribute>
@@ -15427,7 +15428,7 @@ Garancia: 3 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[levegős]]></Attribute_value>
+				<Attribute_value><![CDATA[Légellenállás]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -15919,7 +15920,7 @@ Garancia: 3 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -16056,7 +16057,7 @@ Garancia: 2 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[légfékrendszer]]></Attribute_value>
+				<Attribute_value><![CDATA[Légellenállás]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Programok száma]]></Attribute_name>
@@ -16667,7 +16668,7 @@ Garancia: 2 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -16984,7 +16985,7 @@ Garancia: 2 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -17245,7 +17246,7 @@ Garancia: 2 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -18124,7 +18125,7 @@ Garancia: 2 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -18267,7 +18268,7 @@ Garancia: 2 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -20342,7 +20343,7 @@ Garancia: 2 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[elektromágneses fék]]></Attribute_value>
+				<Attribute_value><![CDATA[Elektromágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -20491,7 +20492,7 @@ Garancia: 3 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -20639,7 +20640,7 @@ Garancia: 3 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -20800,7 +20801,7 @@ Garancia: 3 év]]></Description>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Fékrendszer]]></Attribute_name>
-				<Attribute_value><![CDATA[mágneses]]></Attribute_value>
+				<Attribute_value><![CDATA[Permanens mágnes]]></Attribute_value>
 			</Attribute>
 			<Attribute>
 				<Attribute_name><![CDATA[Ellenállási fokozatok]]></Attribute_name>
@@ -34330,8 +34331,8 @@ Márka: Toorx]]></Description>
 		<Name><![CDATA[HC Home Fitness BC68504 elliptikus tréner]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Elliptikus tréner]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-HOME-FITNESS-BC68504-elliptikus-trener]]></ProductUrl>
-		<Price>249900</Price>
-		<NetPrice>196772</NetPrice>
+		<Price>269900</Price>
+		<NetPrice>212520</NetPrice>
 		<ProductNumber><![CDATA[BC68504]]></ProductNumber>
 		<EanCode>5999862765774</EanCode>
 		<Description><![CDATA[HC HOME FITNESS BC68504 elliptikus tréner leírása:
