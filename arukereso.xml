@@ -1,149 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <Products>
 	<Product>
-		<Identifier><![CDATA[7911439_IIosztaly]]></Identifier>
-		<Manufacturer><![CDATA[Opti]]></Manufacturer>
-		<Name><![CDATA[Opti Easy Fold Futópad /II Osztályú temrék/]]></Name>
-		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
-		<ProductUrl><![CDATA[https://futopadoutlet.hu/Opti-Easy-Fold-Futopad-II-Osztalyu-temrek]]></ProductUrl>
-		<Price>99900</Price>
-		<NetPrice>78661</NetPrice>
-		<ProductNumber><![CDATA[7911439_IIosztaly]]></ProductNumber>
-		<Description><![CDATA[Robusztus felépítés és stabilitás
-Az Opti Easy Fold futópadot rendszeres terhelésre tervezték. Erős vázszerkezete és minőségi anyaghasználata stabilitást biztosít futás közben.
-Kényelmes és biztonságos futófelület
-A tágas futófelület szabadságot ad a mozgásban, az ízületkímélő rendszer pedig elnyeli a lépések okozta rázkódást.
-Szolgáltatásaink – akkor sincs baj, ha baj van
-Hivatalos szervizháttér: Saját szervizcsapattal rendelkezünk.
-Azonnal, raktárról: Nem kell heteket várnia.
-Műszaki adatok
-Termékazonosítás
-Márka: Opti
-Modellnév: Easy
-Cikkszám: 7911439
-Szín: Fekete
-Típus: Motoros futópad
-Felhasználási kategória: Otthoni
-EN957 besorolás: Van
-Tanúsítványok: TÜV, GS, ROHS, CE
-Motor és sebesség
-Motor típusa: DC
-Motor folyamatos teljesítménye: 2,0
-Motor csúcsteljesítménye: 3 LE
-Minimális sebesség: 0,8 km/h
-Maximális sebesség: 13 km/h
-Sebességállítás léptéke: 0,1 km/h
-Ajánlott maximális üzemidő: 40 perc használat, utána 6 óra pihentetés
-Futófelület és mechanika
-Futófelület mérete: 120 × 42 cm
-Futószalag vastagsága: 1,6 mm
-Ízületkímélés típusa: Gyenge
-Dőlésszög állítása: Manuális
-Programok és mérési funkciók
-Beépített programok száma: 10
-Célprogramok: Idő, távolság, kalória
-Testzsírmérés: Van
-Szünet funkció: Igen
-Gyorsindítás: Van
-Sebesség-gyorsgombok: Vannak
-Dőlésszög-gyorsgombok: Nincsenek
-Kézi vezérlés: Van
-Pulzusmérés: Van
-Mellkasi öv vevő: Nincs
-Mellkasi öv tartozék: Nem
-Kijelző és kapcsolat
-Kijelző típusa: Nincs megadva
-Okos kijelző: Nincs
-Színes kijelző: Nem
-Érintőképernyő: Nincs
-Kijelzett adatok: Pulzus, kalória, távolság, idő és sebesség
-Wi-Fi: Nincs
-Audio bemenet: Van
-Alkalmazás-kompatibilitás: Nincs
-Biztonság és kialakítás
-Összecsukhatóság: Felhajtható
-Leengedési rendszer: Soft Drop
-Szállítókerekek: Vannak
-Szintezés: Nincs
-Biztonsági kulcs: Van
-Hangulatvilágítás: Nincs
-Zajszint: Csendes
-Terhelhetőség, méretek és garancia
-Maximális felhasználói testsúly: 110 kg
-Felhasználási szint: Haladó
-Nettó súly: 58 kg
-Bruttó súly: 110 kg
-Doboz tartalma: Biztonsági kulcs, tápkábel, szerelési csavarok és szerszámok, használati és összeszerelési útmutató
-Garancia: 2 év]]></Description>
-		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/7911439_IIosztaly.jpg]]></ImageUrl>
-		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/7911439_IIosztaly_altpic_1.jpg]]></ImageUrl2>
-		<ImageUrl3><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/7911439_IIosztaly_altpic_2.jpg]]></ImageUrl3>
-		<ImageUrl4><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/7911439_IIosztaly_altpic_3.jpg]]></ImageUrl4>
-		<ImageUrl5><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/7911439_IIosztaly_altpic_4.jpg]]></ImageUrl5>
-		<ImageUrl6><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/7911439_IIosztaly_altpic_5.jpg]]></ImageUrl6>
-		<ImageUrl7><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/7911439_IIosztaly_altpic_6.jpg]]></ImageUrl7>
-		<DeliveryTime>NO</DeliveryTime>
-		<Oversize>0</Oversize>
-		<Weight>58 kg</Weight>
-		<Warranty>24</Warranty>
-		<BasketDisabled>1</BasketDisabled>
-		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
-		<Attributes>
-			<Attribute>
-				<Attribute_name><![CDATA[Teherbírás]]></Attribute_name>
-				<Attribute_value><![CDATA[110 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Max terhelhetőség]]></Attribute_name>
-				<Attribute_value><![CDATA[110 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Futófelület mérete]]></Attribute_name>
-				<Attribute_value><![CDATA[120 x 42 cm]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Motor teljesítmény]]></Attribute_name>
-				<Attribute_value><![CDATA[2 LE]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Dőlésszög]]></Attribute_name>
-				<Attribute_value><![CDATA[Manuális dőlésszög]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Végsebesség]]></Attribute_name>
-				<Attribute_value><![CDATA[13 km/h]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Programok száma]]></Attribute_name>
-				<Attribute_value><![CDATA[10 Program]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Súly]]></Attribute_name>
-				<Attribute_value><![CDATA[58 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Telefon - táblagéptartó van?]]></Attribute_name>
-				<Attribute_value><![CDATA[Igen]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Felhasználás módja]]></Attribute_name>
-				<Attribute_value><![CDATA[Otthoni-Családi]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Futófelület szélessége]]></Attribute_name>
-				<Attribute_value><![CDATA[42 cm]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Futófelület hossza]]></Attribute_name>
-				<Attribute_value><![CDATA[120 cm]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
-				<Attribute_value><![CDATA[BIDx15]]></Attribute_value>
-			</Attribute>
-		</Attributes>
-	</Product>
-	<Product>
 		<Identifier><![CDATA[RK1912]]></Identifier>
 		<Name><![CDATA[COMTEK RK1912 Masszázsfotel]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Masszázsfotelek]]></Category>
@@ -681,10 +538,10 @@ Teljes körű garancia: 3 év]]></Description>
 		<Name><![CDATA[HC Home Fitness 4860 futópad]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-Home-Fitness-4860]]></ProductUrl>
-		<Price>599900</Price>
-		<NetPrice>472362</NetPrice>
+		<Price>374900</Price>
+		<NetPrice>295197</NetPrice>
 		<ProductNumber><![CDATA[T4860FZ]]></ProductNumber>
-		<Description><![CDATA[A termék januárban érkezik!
+		<Description><![CDATA[Januárban érkezik! Rendeld elő most kedvezményes áron, mielőtt az árak emelkednek!
 1. HC Home Fitness 4860: 2,5 LE folyamatos teljesítmény, akár 20 km/h
 A HC Home Fitness 4860 futópad otthoni gyalogláshoz és futáshoz készült, haladó felhasználók számára is. DC Brushless, azaz szénkefe nélküli motorja 2,5 LE folyamatos és 4 LE csúcsteljesítményt biztosít. A sebesség 0,8–20 km/h között, 0,1 km/h-s lépésekben állítható, így a kényelmes sétától a lendületes futásig választhatja meg a tempót. A motorosan, legfeljebb 20%-ig állítható dőlésszög emelkedős edzésekhez is lehetőséget ad. A sebesség és a dőlésszög gyorsgombokkal is szabályozható.
 A 140 × 48 cm-es futófelület, az 1,8 mm vastag futószalag és a rugós-szilikonos csillapítás a kényelmesebb mozgást szolgálja. A gép maximális felhasználói terhelhetősége 130 kg, nettó tömege 75 kg. Az ajánlott maximális folyamatos használat 2 óra, amelyet 2–3 óra pihentetés kövessen.
@@ -988,10 +845,10 @@ Garancia: 1 év]]></Description>
 		<Name><![CDATA[HC Home Fitness 4800 futópad]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-Home-Fitness-T4800F-futopad]]></ProductUrl>
-		<Price>599900</Price>
-		<NetPrice>472362</NetPrice>
+		<Price>399900</Price>
+		<NetPrice>314882</NetPrice>
 		<ProductNumber><![CDATA[T4800F]]></ProductNumber>
-		<Description><![CDATA[A termék januárban érkezik!
+		<Description><![CDATA[Januárban érkezik! Rendeld elő most kedvezményes áron, mielőtt az árak emelkednek!
 A HC Home Fitness T4800F futópad 2,75 lóerős folyamatos motorteljesítményével és akár 20 km/h-s sebességével a könnyed sétától az intenzív futásig minden edzésformához ideális társ. A motorikusan állítható, akár 18%-os emelkedővel otthonodban is átélheted a hegymenet kihívásait.
 Élvezd a kényelmes, ízületkímélő futás élményét! A tágas, 140 × 48 cm-es futófelület természetes mozgásszabadságot biztosít, míg a kombinált gumi- és szilikoncsillapítás mérsékli a talajfogáskor fellépő ütődéseket.
 Tedd változatossá az edzéseidet a 24 beépített programmal! A Kinomap, FitShow és Zwift alkalmazásokkal virtuális útvonalakat fedezhetsz fel, új kihívásokat kereshetsz, és hosszú távon is fenntarthatod a motivációdat.
@@ -1072,8 +929,8 @@ Bruttó súly: ---
 Egyéb
 Doboz tartalma: Biztonsági kulcs, tápkábel, jack kábel, összeszereléshez szükséges csavarok, szerszámok, használati és összeszerelés útmutató
 Garancia
-Váz garancia: 3 év
-Motor garancia: 3év
+Váz garancia: 5 év
+Motor garancia: 5 év
 Teljes körű garancia: 3 év]]></Description>
 		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/T4800F.jpg]]></ImageUrl>
 		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/T4800F_altpic_1.jpg]]></ImageUrl2>
@@ -1082,6 +939,7 @@ Teljes körű garancia: 3 év]]></Description>
 		<ImageUrl5><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/T4800F_altpic_4.jpg]]></ImageUrl5>
 		<DeliveryTime>NO</DeliveryTime>
 		<Oversize>0</Oversize>
+		<Weight>85 kg</Weight>
 		<Warranty>36</Warranty>
 		<BasketDisabled>1</BasketDisabled>
 		<MaxCPCMultiplier>BIDx1</MaxCPCMultiplier>
@@ -12810,11 +12668,11 @@ A tágas, 120 × 46 cm-es futófelület minden futó számára megfelelő helyet
 		<ImageUrl4><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/7811364_altpic_3.jpg]]></ImageUrl4>
 		<ImageUrl5><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/7811364_altpic_4.jpg]]></ImageUrl5>
 		<ImageUrl6><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/7811364_altpic_5.jpg]]></ImageUrl6>
-		<DeliveryTime>NO</DeliveryTime>
+		<DeliveryTime>4 munkanap</DeliveryTime>
 		<Oversize>0</Oversize>
 		<Weight>53500 g</Weight>
 		<Warranty>24</Warranty>
-		<BasketDisabled>1</BasketDisabled>
+		<BasketDisabled>0</BasketDisabled>
 		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
 		<Attributes>
 			<Attribute>
@@ -13445,11 +13303,11 @@ Teljes körű garancia: 3 év]]></Description>
 		<Name><![CDATA[HC Home Fitness T3 Futópad]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-Home-Fitness-T3-Futopad]]></ProductUrl>
-		<Price>299900</Price>
-		<NetPrice>236142</NetPrice>
+		<Price>199900</Price>
+		<NetPrice>157402</NetPrice>
 		<ProductNumber><![CDATA[YP-M5745]]></ProductNumber>
 		<EanCode>5999579690383</EanCode>
-		<Description><![CDATA[Elővásárlási akció! (kedvezmény / előrendelés)
+		<Description><![CDATA[Januárban érkezik! Rendeld elő most kedvezményes áron, mielőtt az árak emelkednek!
 Műszaki adatok
 Termékazonosítás
 Márka: HC Home Fitness
@@ -13554,11 +13412,11 @@ Teljes körű garancia: 3 év]]></Description>
 		<Name><![CDATA[HC Home Fitness Enduro Futópad]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-Home-Fitness-Enduro-Futopad]]></ProductUrl>
-		<Price>399900</Price>
-		<NetPrice>314882</NetPrice>
+		<Price>349900</Price>
+		<NetPrice>275512</NetPrice>
 		<ProductNumber><![CDATA[YP-M5]]></ProductNumber>
 		<EanCode>5999579690376</EanCode>
-		<Description><![CDATA[A termék januárban érkezik!
+		<Description><![CDATA[Januárban érkezik! Rendeld elő most kedvezményes áron, mielőtt az árak emelkednek!
 1. Változatos edzés, valódi futásélmény
 Lépj túl a hagyományos futópados edzéseken! Az emelkedők mellett a lejtmeneti funkció is lehetővé teszi a természetes terepviszonyok szimulálását, így minden edzés új kihívást tartogat. A praktikus forgatógombbal egyetlen mozdulattal szabályozhatod a sebességet.
 2. Motiváció minden kilométeren
@@ -13653,11 +13511,11 @@ Teljes körű garancia: 3 év]]></Description>
 		<ImageUrl6><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/YP-M5_altpic_5.jpg]]></ImageUrl6>
 		<ImageUrl7><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/YP-M5_altpic_6.jpg]]></ImageUrl7>
 		<ImageUrl8><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/YP-M5_altpic_7.jpg]]></ImageUrl8>
-		<DeliveryTime>4 munkanap</DeliveryTime>
+		<DeliveryTime>NO</DeliveryTime>
 		<Oversize>0</Oversize>
 		<Weight>101 kg</Weight>
 		<Warranty>36</Warranty>
-		<BasketDisabled>0</BasketDisabled>
+		<BasketDisabled>1</BasketDisabled>
 		<MaxCPCMultiplier>BIDx1</MaxCPCMultiplier>
 		<Attributes>
 			<Attribute>
@@ -13712,11 +13570,12 @@ Teljes körű garancia: 3 év]]></Description>
 		<Name><![CDATA[HC Home Fitness Nova Futópad]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-Home-Fitness-Nova-Futopad]]></ProductUrl>
-		<Price>460000</Price>
-		<NetPrice>362205</NetPrice>
+		<Price>349900</Price>
+		<NetPrice>275512</NetPrice>
 		<ProductNumber><![CDATA[YP-M6]]></ProductNumber>
 		<EanCode>5999579690369</EanCode>
-		<Description><![CDATA[1. 150 kg-os terhelhetőség – stabilitás minden lépésnél
+		<Description><![CDATA[Januárban érkezik! Rendeld elő most kedvezményes áron, mielőtt az árak emelkednek!
+1. 150 kg-os terhelhetőség – stabilitás minden lépésnél
 A Nova futópad masszív kialakítása megbízható alapot biztosít a mindennapos edzésekhez. Kiemelkedő teherbírásának köszönhetően nagyobb testsúlyú felhasználók számára is ideális választás.
 2. 4,5 LE csúcsteljesítmény – erő az intenzív edzésekhez
 Az erőteljes motor a kényelmes gyaloglástól a lendületes futásig támogatja a változatos edzéseket. Akár állóképességedet fejlesztenéd, akár új egyéni csúcsokat szeretnél elérni, a Nova készen áll a kihívásra.
@@ -13859,11 +13718,12 @@ Teljes körű garancia: 3 év]]></Description>
 		<Name><![CDATA[HC Home Fitness Compact Evezőgép]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Evezőgép]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-Home-Fitness-Compact-Evezogep]]></ProductUrl>
-		<Price>125000</Price>
-		<NetPrice>98425</NetPrice>
+		<Price>99900</Price>
+		<NetPrice>78661</NetPrice>
 		<ProductNumber><![CDATA[YP-V2]]></ProductNumber>
 		<EanCode>5999579690345</EanCode>
-		<Description><![CDATA[1. HC Home Fitness Compact – otthoni evezés 32 ellenállási fokozattal
+		<Description><![CDATA[Januárban érkezik! Rendeld elő most kedvezményes áron, mielőtt az árak emelkednek!
+1. HC Home Fitness Compact – otthoni evezés 32 ellenállási fokozattal
 A HC Home Fitness Compact evezőgép praktikus választás, ha otthon szeretné saját tempójában végezni az evezős edzéseket. A mágnesfékes rendszer 32, manuálisan állítható ellenállási fokozata lehetőséget ad arra, hogy a terhelést az aktuális edzéshez igazítsa. Könnyedebb mozgáshoz és intenzívebb edzéshez egyaránt kiválaszthatja a megfelelő beállítást.
 A gép 88 cm hosszú sínnel rendelkezik, a táblázat szerinti ajánlott felhasználói magasság 150–190 cm. Maximális felhasználói terhelhetősége 150 kg. Fekete kivitele könnyen illeszkedik az otthoni edzősarokba.
 2. Követhető edzésadatok a 3 hüvelykes LCD kijelzőn
@@ -13927,11 +13787,11 @@ Teljes körű garancia: 1 év]]></Description>
 		<ImageUrl8><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/YP-V2_altpic_7.jpg]]></ImageUrl8>
 		<ImageUrl9><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/YP-V2_altpic_8.jpg]]></ImageUrl9>
 		<ImageUrl10><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/YP-V2_altpic_9.jpg]]></ImageUrl10>
-		<DeliveryTime>4 munkanap</DeliveryTime>
+		<DeliveryTime>NO</DeliveryTime>
 		<Oversize>0</Oversize>
 		<Weight>21 kg</Weight>
 		<Warranty>24</Warranty>
-		<BasketDisabled>0</BasketDisabled>
+		<BasketDisabled>1</BasketDisabled>
 		<MaxCPCMultiplier>BIDx1</MaxCPCMultiplier>
 		<Attributes>
 			<Attribute>
@@ -21004,11 +20864,12 @@ Garancia: 3 év]]></Description>
 		<Name><![CDATA[HC Home Fitness LD6001 multifunkciós otthoni edzőgép]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Kondigép, multifunkciós edzőgép]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-Home-Fitness-LD6001]]></ProductUrl>
-		<Price>199900</Price>
-		<NetPrice>157402</NetPrice>
+		<Price>249900</Price>
+		<NetPrice>196772</NetPrice>
 		<ProductNumber><![CDATA[LD6001]]></ProductNumber>
 		<EanCode>5999579690277</EanCode>
-		<Description><![CDATA[A megrendelt terméket akár összeszerelt állapotban is kiszállítjuk önnek.
+		<Description><![CDATA[Áruházi bemutató darab
+A megrendelt terméket akár összeszerelt állapotban is kiszállítjuk önnek.
 HC Home Fitness LD6001 multifunkciós otthoni edzőgép
 A HC Home Fitness LD6001 multifunkciós otthoni edzőgép stabil, lapsúlyos rendszerével változatos és hatékony erősítő edzést tesz lehetővé. A gép a felsőtest és az alsótest főbb izomcsoportjainak edzésére is alkalmas. Kompakt mérete, masszív szerkezete és 72 kg-os lapsúlykészlete miatt otthoni edzőszobába, garázsba vagy kisebb fitneszhelyiségbe is megfelelő választás lehet.
 Változatos teljes testes edzés
@@ -21056,11 +20917,11 @@ Garancia: 2 év]]></Description>
 		<ImageUrl5><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/LD6001_altpic_4.jpg]]></ImageUrl5>
 		<ImageUrl6><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/LD6001_altpic_5.jpg]]></ImageUrl6>
 		<ImageUrl7><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/LD6001_altpic_6.jpg]]></ImageUrl7>
-		<DeliveryTime>4 munkanap</DeliveryTime>
+		<DeliveryTime>NO</DeliveryTime>
 		<Oversize>0</Oversize>
 		<Weight>216 kg</Weight>
 		<Warranty>24</Warranty>
-		<BasketDisabled>0</BasketDisabled>
+		<BasketDisabled>1</BasketDisabled>
 		<MaxCPCMultiplier>BIDx1</MaxCPCMultiplier>
 		<Attributes>
 			<Attribute>
@@ -25670,10 +25531,10 @@ Teljes körű garancia: 3 év]]></Description>
 		<Name><![CDATA[HC Home Fitness Aspire Plus futópad]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/HC-HOME-FITNESS-GHN5530-FUTOPAD]]></ProductUrl>
-		<Price>599900</Price>
-		<NetPrice>472362</NetPrice>
+		<Price>374900</Price>
+		<NetPrice>295197</NetPrice>
 		<ProductNumber><![CDATA[GHN5530]]></ProductNumber>
-		<Description><![CDATA[A termék januárban érkezik!
+		<Description><![CDATA[Januárban érkezik! Rendeld elő most kedvezményes áron, mielőtt az árak emelkednek!
 HC Home Fitness Aspire Plus futópad
 Motor teljesítmény:(4,5 LE maximális teljesítmény)
 Futófelület (H x Sz): 140 x 52 cm
@@ -28978,7 +28839,15 @@ Teljes körű garancia: 3 év]]></Description>
 		<NetPrice>314882</NetPrice>
 		<ProductNumber><![CDATA[TB250C]]></ProductNumber>
 		<EanCode>5999862765972</EanCode>
-		<Description><![CDATA[HC Home Fitness TB250C – Modern és Kompakt Otthoni Futópad 18 km/h Végsebességgel
+		<Description><![CDATA[Automatikus kenőrendszer
+Az automatikus kenőrendszer gondoskodik a futószalag megfelelő kenéséről, így nincs szükség kézi olajozásra.
+Működése:
+A beépített vékony csövön keresztül a szilikonolaj közvetlenül a futószalag alá jut.
+A rendszer automatikusan vagy egy gomb megnyomásával adagolja az olajat, amelyet a mozgó futószalag egyenletesen eloszlat.
+Karbantartása:
+Kizárólag futópadhoz ajánlott, folyékony szilikonolajat használjon. Más típusú olaj károsíthatja vagy eltömítheti a rendszert.
+Néhány havonta ellenőrizze az olajszintet, és szükség esetén töltse utána.
+HC Home Fitness TB250C – Modern és Kompakt Otthoni Futópad 18 km/h Végsebességgel
 A HC Home Fitness TB250C egy jól felszerelt, otthoni használatra tervezett futópad, amely a modern funkciókat és a praktikus kialakítást egyensúlyban kínálja. A Dark Shadow akril LED kijelző jól áttekinthető formában jeleníti meg az edzés legfontosabb adatait, így a használat kényelmesen követhető marad. A 3.0 LE Brushless (szénkefe nélküli) motor egyenletes működést és megbízható teljesítményt biztosít a mindennapi edzésekhez. A 130 kg-os teherbírás stabil alapot ad a rendszeres otthoni használathoz. A TB250C egy átgondolt, jól használható otthoni futópad, amely gyalogláshoz és futáshoz egyaránt megfelelő választás lehet.
 1. Erősebb otthoni futópad stabil teljesítménnyel
 A HC Home Fitness TB250C otthoni futópad egyik fontos előnye a 3.0 LE Brushless (szénkefe nélküli) motor, amely egyenletes működést biztosít a rendszeres kardióedzésekhez. A Brushless technológia csendesebb és korszerűbb megoldást kínál a mindennapi használat során. Az 1,0–18 km/h közötti sebességtartomány lehetővé teszi, hogy a tempós gyaloglástól a lendületesebb futásig többféle edzésformát is kényelmesen végezzen. A 130 kg-os maximális terhelhetőség stabil alapot ad a kiszámítható otthoni használathoz. Ez a modell olyan felhasználóknak lehet jó választás, akik erősebb, megbízhatóbb futópadot keresnek a mindennapi mozgáshoz. A TB250C jól használható, stabil teljesítményű futópad otthonra.
@@ -32590,11 +32459,11 @@ Teljes körű garancia: 2 év]]></Description>
 		<Name><![CDATA[HC Home Fitness Viking T12B – Kompakt otthoni okos futópad gyalogláshoz és kocogáshoz]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/hc-home-fitness-viking-t12b-osszecsukhato-futopad]]></ProductUrl>
-		<Price>299900</Price>
-		<NetPrice>236142</NetPrice>
+		<Price>199900</Price>
+		<NetPrice>157402</NetPrice>
 		<ProductNumber><![CDATA[T12B]]></ProductNumber>
 		<EanCode>5999862765941</EanCode>
-		<Description><![CDATA[A termék januárban érkezik!
+		<Description><![CDATA[Januárban érkezik! Rendeld elő most kedvezményes áron, mielőtt az árak emelkednek!
 1. Kompakt futópad otthoni használatra
 A HC Home Fitness Viking T12B futópad ideális választás lehet azok számára, akik kompakt méretű, otthoni futópadot keresnek rendszeres gyalogláshoz vagy könnyebb kocogáshoz. A stabil vázszerkezet és a 100 kg-os teherbírás megbízható alapot biztosít a mindennapi használathoz. Kis helyigényű kialakítása miatt könnyebben elhelyezhető lakásban, ezért praktikus megoldás lehet kisebb terekben is. A futófelület elegendő helyet kínál a kényelmes mozgáshoz, így a napi kardióedzés egyszerűen beilleszthető az otthoni rutinba. A 16 km/h maximális sebesség megfelel a hétköznapi edzésekhez, legyen szó tempós sétáról vagy mérsékeltebb futásról. A Viking T12B futópad kialakítása a kiszámítható, stabil és kényelmes használhatóságot helyezi előtérbe. Ez a modell egy jól átgondolt otthoni futópad, amely a rendszeres mozgás támogatására készült.
 2. LED kijelző és alapvető edzésadatok nyomon követése
@@ -32947,37 +32816,6 @@ Elsődlegesen futópadokhoz ajánlott, de nagy méretű evezőgépekhez, ellipti
 Mérete: 200x100x0,9 cm
 Garancia: 1 év]]></Description>
 		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/szonyeg_extra_nagy.jpg]]></ImageUrl>
-		<DeliveryTime>4 munkanap</DeliveryTime>
-		<Oversize>0</Oversize>
-		<Weight>2400 g</Weight>
-		<Warranty>12</Warranty>
-		<BasketDisabled>0</BasketDisabled>
-		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
-		<Attributes>
-			<Attribute>
-				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
-				<Attribute_value><![CDATA[BIDx15]]></Attribute_value>
-			</Attribute>
-		</Attributes>
-	</Product>
-	<Product>
-		<Identifier><![CDATA[szonyeg_nagy]]></Identifier>
-		<Manufacturer><![CDATA[Toorx]]></Manufacturer>
-		<Name><![CDATA[Toorx alátét szőnyeg nagy]]></Name>
-		<Category><![CDATA[Sport > Fitnesz > Egyéb fitnesz eszköz]]></Category>
-		<ProductUrl><![CDATA[https://futopadoutlet.hu/Toorx-alatet-szonyeg-nagy]]></ProductUrl>
-		<Price>22900</Price>
-		<NetPrice>18031</NetPrice>
-		<ProductNumber><![CDATA[szonyeg_nagy]]></ProductNumber>
-		<Description><![CDATA[Toorx alátét szőnyeg nagy leírás
-A nagyméretű Toorx alátét szőnyeg használatának előnyei
-A nagy méretű Toorx alátét szőnyeg elsődlegesen futópadokhoz ajánlott, de nagy méretű evezőgépekhez, elliptikus trénerekhez, háttámlás szobakerékpárokhoz is megfelelő.
-- Speciális kialakításának köszönhetően, egyszerűen elnyeli a keletkező zajokat, védi a padlót a karcolásoktól és verejtéktől.
-- A nagyszerű Toorx alátét védőszőnyeg fekete színben érhető el.
-- Kiegészítő vásárlás olcsón, gyors házhoz-szállítással.
-Mérete: 200x100x0,6 cm
-Garancia: 1 év]]></Description>
-		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/szonyeg_nagy.jpg]]></ImageUrl>
 		<DeliveryTime>4 munkanap</DeliveryTime>
 		<Oversize>0</Oversize>
 		<Weight>2400 g</Weight>
@@ -35553,140 +35391,6 @@ Garancia: 2 év]]></Description>
 		</Attributes>
 	</Product>
 	<Product>
-		<Identifier><![CDATA[jet1007z]]></Identifier>
-		<Manufacturer><![CDATA[Reebok]]></Manufacturer>
-		<Name><![CDATA[Reebok Jet100z összecsukható futópad]]></Name>
-		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
-		<ProductUrl><![CDATA[https://futopadoutlet.hu/Reebok-Jet100z-osszecsukhato-futopad]]></ProductUrl>
-		<Price>375000</Price>
-		<NetPrice>295276</NetPrice>
-		<ProductNumber><![CDATA[jet1007z]]></ProductNumber>
-		<Description><![CDATA[Reebok Jet100z futópad
-A Reebok Jet100z otthoni futópad hatpontos Soft Tech Silicone rendszere csillapítja a lépések okozta ütődést. Edzés közben a sebesség és az emelkedés a konzol vagy a kapaszkodók gombjaival állítható. Használat után a gép összecsukható, a beépített kerekekkel pedig könnyen mozgatható.
-Edzésalkalmazások
-A futópad Bluetooth-on keresztül kapcsolható telefonhoz vagy táblagéphez. A megadott rendszerkövetelmény Android 7.0 vagy iOS 8.0, illetve Bluetooth 4.0 vagy újabb verzió.
-A Zwiftben virtuális útvonalakon futhatsz, edzéstervet készíthetsz és másokkal is edzhetsz. Letöltés Androidra vagy iOS-re.
-A Kinomap videós útvonalakat, térképet, szintprofilt és edzésadatokat kínál. Az útvonalak időtartam, nehézség vagy ország szerint is szűrhetők. Többjátékos módban akár négyen edzhetnek ugyanazon az útvonalon. Az eredmények megoszthatók, és GPS-szel rögzített útvonalvideók is feltölthetők.
-Üzembe helyezés és karbantartás
-A megrendelhető üzembe helyezés díja 19 900 Ft. A szolgáltatás tartalmazza a futószalag beállítását és első olajozását, a motor bejáratását, valamint az emelőmotor, a pulzusérzékelők, a hangszórók és a kezelőgombok ellenőrzését. A gépet ezután visszacsomagoljuk az eredeti dobozába.
-A futószalagot a karbantartási útmutató és a gép dokumentációja szerint kend futópadhoz való szilikonolajjal. A padló védelméhez alátétszőnyeg is rendelhető.
-Útmutató az otthoni futópad kiválasztásához
-Műszaki adatok
-Termékazonosítás
-Márka: Reebok
-Modellnév: Jet100z
-Cikkszám: jet1007z
-Szín: Fekete
-Típus: Motoros
-Felhasználási kategória: Otthoni
-EN957 besorolás: Van
-Tanúsítványok: TÜV, GS, ROHS, CE
-Garancia: 24 hónap
-Motor és teljesítmény
-Motor típusa: DC
-Folyamatos motorteljesítmény: 2,0 LE
-Motor csúcsteljesítménye: 3,0 LE
-Minimális sebesség: 0,8 km/h
-Maximális sebesség: 18 km/h
-Sebességállítás léptéke: 0,1 km/h
-Ajánlott maximális üzemidő: 1 óra használat, utána 6 óra pihentetés
-Futófelület és mechanika
-Futófelület mérete: 130 × 43 cm
-Futószalag vastagsága: 1,6 mm
-Rezgéscsillapítás: Hatpontos Soft Tech Silicone
-Emelkedésállítás: Motoros, a konzolról és a kapaszkodóról vezérelhető
-Állítható emelkedés: 0–12%
-Teherbírás: 110 kg
-A futópad tömege: 87 kg
-Méret: 168 × 76 × 133 cm
-Méret összecsukva: 104 × 76 × 148 cm
-Edzésprogramok
-Beépített programok száma összesen: 49
-Célprogramok: Idő, távolság vagy kalória alapján
-Testzsírmérés: Van
-Szüneteltetés: Van
-Gyorsindítás: Van
-Sebességállító gyorsgombok: Van
-Emelkedésállító gyorsgombok: Van
-Kézi vezérlés: Van
-Mérési funkciók
-Pulzusmérés: Markolati érzékelők
-Mellkasi öv vevőegysége: Nincs
-Mellkasi öv a csomagban: Nincs
-Kijelző és kapcsolat
-Kijelző típusa: Dark Shadow akril LED
-Okoskijelző: Nem
-Színes kijelző: Nem
-Dönthető képernyő: Nem
-Megjelenített adatok: Sebesség, megtett távolság, eltelt idő, pulzus, emelkedés, elégetett kalória és aktív program
-Bluetooth-kapcsolat: Van]]></Description>
-		<ImageUrl><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_pic/jet1007z.jpg]]></ImageUrl>
-		<ImageUrl2><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/jet1007z_altpic_1.jpg]]></ImageUrl2>
-		<ImageUrl3><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/jet1007z_altpic_2.jpg]]></ImageUrl3>
-		<ImageUrl4><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/jet1007z_altpic_3.jpg]]></ImageUrl4>
-		<ImageUrl5><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/jet1007z_altpic_4.jpg]]></ImageUrl5>
-		<ImageUrl6><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/jet1007z_altpic_5.jpg]]></ImageUrl6>
-		<ImageUrl7><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/jet1007z_altpic_6.jpg]]></ImageUrl7>
-		<ImageUrl8><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/jet1007z_altpic_7.jpg]]></ImageUrl8>
-		<ImageUrl9><![CDATA[https://futopadoutlet.hu/shop_ordered/78016/shop_altpic/jet1007z_altpic_8.jpg]]></ImageUrl9>
-		<DeliveryTime>NO</DeliveryTime>
-		<Oversize>0</Oversize>
-		<Weight>87 kg</Weight>
-		<Warranty>24</Warranty>
-		<BasketDisabled>1</BasketDisabled>
-		<MaxCPCMultiplier>BIDx15</MaxCPCMultiplier>
-		<Attributes>
-			<Attribute>
-				<Attribute_name><![CDATA[Teherbírás]]></Attribute_name>
-				<Attribute_value><![CDATA[110 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Futófelület mérete]]></Attribute_name>
-				<Attribute_value><![CDATA[130 x 43 cm]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Motor teljesítmény]]></Attribute_name>
-				<Attribute_value><![CDATA[2 LE]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Dőlésszög]]></Attribute_name>
-				<Attribute_value><![CDATA[0-12%-ig motorikus]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Végsebesség]]></Attribute_name>
-				<Attribute_value><![CDATA[18 km/h]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Programok száma]]></Attribute_name>
-				<Attribute_value><![CDATA[30]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Súly]]></Attribute_name>
-				<Attribute_value><![CDATA[87 kg]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Telefon - táblagéptartó van?]]></Attribute_name>
-				<Attribute_value><![CDATA[Igen]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Felhasználás módja]]></Attribute_name>
-				<Attribute_value><![CDATA[Otthoni]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Futófelület szélessége]]></Attribute_name>
-				<Attribute_value><![CDATA[43 cm]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[Futófelület hossza]]></Attribute_name>
-				<Attribute_value><![CDATA[130 cm]]></Attribute_value>
-			</Attribute>
-			<Attribute>
-				<Attribute_name><![CDATA[MaxCPCMultiplier]]></Attribute_name>
-				<Attribute_value><![CDATA[BIDx15]]></Attribute_value>
-			</Attribute>
-		</Attributes>
-	</Product>
-	<Product>
 		<Identifier><![CDATA[VF800]]></Identifier>
 		<Manufacturer><![CDATA[Vector]]></Manufacturer>
 		<Name><![CDATA[Vector Fitness 800 professzionális airbike]]></Name>
@@ -35875,8 +35579,8 @@ Súlytárcsa tároló 80 kg/db]]></Description>
 		<Name><![CDATA[HC Home fitness GHN420 futópad - 2.5 LE, 100 kg teherbírás, akár 90 perc használat, laposra csukható]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/hc-home-fitness-ghn-420-futopad]]></ProductUrl>
-		<Price>199900</Price>
-		<NetPrice>157402</NetPrice>
+		<Price>149900</Price>
+		<NetPrice>118031</NetPrice>
 		<ProductNumber><![CDATA[GHN420]]></ProductNumber>
 		<EanCode>5999862765668</EanCode>
 		<Description><![CDATA[HC Home Fitness GHN420 – Laposra csukható futópad otthoni edzéshez
@@ -36140,8 +35844,8 @@ Teljes körű garancia: 2 év]]></Description>
 		<Name><![CDATA[Reebok FR30 Spin-Bike Aerobik kerékpár]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Szobakerékpár]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/Reebok-FR30-Spin-Bike-Aerobik-kerekpar]]></ProductUrl>
-		<Price>349900</Price>
-		<NetPrice>275512</NetPrice>
+		<Price>249900</Price>
+		<NetPrice>196772</NetPrice>
 		<ProductNumber><![CDATA[329_8606]]></ProductNumber>
 		<Description><![CDATA[Reebok FR30 Sprint Bike aerobik kerékpár – 18 kg-os lendkerék és 32 fokozat
 A Reebok FR30 Sprint Bike sportos kialakítású, elektronikusan vezérelt mágnesfékes aerobik kerékpár intenzív otthoni kardióedzéshez. A 18 kg-os lendkerék egyenletes, lendületes hajtást biztosít, a 32 ellenállási fokozat pedig pontosan szabályozható terhelést kínál kezdő és haladó edzésekhez.
@@ -48348,8 +48052,8 @@ A 33 cm-es lépéshossz kényelmes, természetes mozgást biztosít. Kézi módb
 		<Name><![CDATA[Opti Easy Fold Futópad - Stabilitás és Kényelem Egyben]]></Name>
 		<Category><![CDATA[Sport > Fitnesz > Futópad]]></Category>
 		<ProductUrl><![CDATA[https://futopadoutlet.hu/opti-easy-fold-futopad-otthonra]]></ProductUrl>
-		<Price>149900</Price>
-		<NetPrice>118031</NetPrice>
+		<Price>99900</Price>
+		<NetPrice>78661</NetPrice>
 		<ProductNumber><![CDATA[7911439]]></ProductNumber>
 		<Description><![CDATA[Robusztus felépítés és stabilitás
 Az Opti Easy Fold futópadot rendszeres terhelésre tervezték. Erős vázszerkezete és minőségi anyaghasználata stabilitást biztosít futás közben.
